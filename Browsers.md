@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Choosing the correct browser is one of the most important things to consider when trying to stay anonymous online. However, privacy often comes at the cost of functionality. For instance, the best way to ensure the privacy and security of the files on your personal computer is not having a connection to the internet at all, but apart from government agencies and some corporate networks, few would consider going to such extremes.
 
@@ -6,6 +6,7 @@ When it comes to browsers, the rules stay the same: the more functionality a bro
 
 The task here is to find a browser that supports all relevant technologies, while maintaining the power and flexibility of customization of blocking features that may be detrimental to privacy. Additionally, the browser has to be free and open source in order to verify its integrity and should not be produced or directly affiliated with a company that gets a major portion of its revenue from tracking users, such as targeted advertisement, to avoid a conflict of interest. Below is a list of browsers and some reasons why they should be used or avoided.
 
+# Browsers currently acceptable in terms of privacy
 ## Firefox
 
 When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en-US/firefox/products/) used to be the go to browser, however with the deprecation of XUL/XPCOM extensions, things are about to change. Firefox 57 is going to mark the end of the rich feature set of the browser, and some of the features are going to be gutted [even earlier](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/). One could always stay on the ESR channel until April 2018, when ESR 52 is going to be deprecated, but that would only mean delaying the inevitable. Therefore it only logically follows, that Firefox must be abandoned in favor of forks that are going to stay true to the original ideology of Mozilla as opposed to what it has become today.
@@ -17,3 +18,39 @@ When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en
 ## Pale Moon
 
 [Pale Moon](https://www.palemoon.org/) is the second feature rich browser recommended for privacy. It is based on a fork of the Gecko engine called Goanna, which maintains the old pre-australis front-end of the browser together with a more modern, patched back-end. It has enhanced security and privacy features, such as a built in canvas spoofer and lacks certain risky features, such as WebRTC. It doesn't support all of the latest Firefox addons, but the vast majority of the useful ones either work or have working alternatives. While it lacks certain features, such as some HTML5 technologies, e10s, WebExtensions, and a modern media parser, it remains a fast a secure browser with a solid foundation. Moonchild has also recently [announced](https://forum.palemoon.org/viewtopic.php?f=1&t=15505&sid=b5dffa404d7014e47f99e035738cb15c) his plans to create a fork of the recent Mozilla Platform, this would translate into a separate project which would be feature-wise similar to Waterfox, but with a more clear long term perspective.
+
+## SeaMonkey
+
+[SeaMonkey](https://www.seamonkey-project.org/) is an application suite that consists of a web browser, an email, RSS and newsgroup client, an HTML editor, and an IRC chat. It has an outdated interface, but the back-end is modern and secure. However, it has limited support for Firefox extensions, including many privacy oriented ones and therefore can not be recommended. The future of the project, in light of the changes in Mozilla's policies, is currently unclear and it remains to be seen, whether SeaMonkey is going to survive in 2018.
+
+## Tor Browser
+
+[Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) is probably the best out-of-the-box solution in terms of privacy. It is a modified version of Firefox ESR, that comes with a built-in Tor network and hardened privacy settings. While Tor Browser may be the best solution for hardcore anonymity uses, such as avoiding government agencies for highly illegal activities, it is not a practical option for general purpose browsing due to the speed limitations of the Tor network.
+
+# Browsers that are not acceptable in terms of privacy
+
+## Internet Explorer/Edge
+
+Proprietary browsers made by Microsoft, a long standing supporter of PRISM. They come built into Windows and receive updates far less often than third party alternatives. Not recommended to anyone concerned with privacy.
+
+## Google Chrome
+
+Chrome is probably the worst major browser one can choose, and considering the usage statistics, it tends to prove my theory that facing a multiple choice problem the majority of people tend to choose the worst possible option. It is proprietary, created by Google, a company focused on selling personalized advertisement and comes with a variety of [built in tracking techniques](https://lifehacker.com/5763452/what-data-does-chrome-send-to-google-about-me). It also lacks the customization and usability set of Gecko-based browsers and therefore should not be used by anyone who values privacy or usability.
+
+## Chromium
+
+Chrome's open source counterpart. It doesn't include all of the tracking methods that come with Chrome, but has previously been [proven](https://arstechnica.com/security/2015/06/not-ok-google-chromium-voice-extension-pulled-after-spying-concerns/) to spy on users after all.
+
+## Opera, Vivaldi, Other proprietary Chromium based browsers
+
+These browsers have all the privacy issues that Chromium has and possibly more, which can't be verified due to the closed source code.
+
+# Browsers that may be acceptable in terms of privacy, but are not recommended for use
+
+## SRWare Iron, Inox, Ungoogled-Chromium, Iridium, Brave, Other privacy oriented Chromium based browsers
+
+All of these browsers seem to lack publicly available audits by independent reviewers to support their privacy claims. Moreover, even assuming that their claims are genuine, they still lack the power of privacy enhancing addons and usability extensions enjoyed by Gecko-based browsers, so there is no practical reason to choose them.
+
+## Other browsers
+
+These include, but are not limited to, Midori, Konqueror, Qupzilla and other open source browsers. They are typically small projects maintained by a dedicated group of developers and can often be buggy or lack certain features that are common in more popular browsers. While their privacy features may be solid, they simply lack the extensive security testing, feature set and extensibility of Gecko-based browsers.
