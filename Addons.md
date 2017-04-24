@@ -40,3 +40,10 @@ Decentraleyes provides local alternatives to libraries that are usually hosted o
 ### [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/?src=search)
 Blocks browser fingerprinting that uses the HTML5 canvas API by spoofing or blocking the readouts.  
 **Pale Moon alternative:** no addon required, set `canvas.poisondata` to `true` in about:config.
+
+### [Self-Destructing Cookies](https://addons.mozilla.org/en-US/firefox/addon/self-destructing-cookies/?src=search)
+Deletes cookies that were set by websites which are no longer used. Has two whitelists which can keep cookies from selected websites for the session or forever.  
+**Pale moon alternatives:** [Cookies Exterminator](https://addons.mozilla.org/en-US/firefox/addon/cookies-exterminator/), [Crush Those Cookies](https://addons.palemoon.org/addon/crush-those-cookies/)
+
+### [Cookies Manager+](https://addons.mozilla.org/en-US/firefox/addon/cookies-manager-plus/?src=search)
+An advanced cookie manager that allows users to find, view, edit and change the parameters of cookies. Also works in Pale Moon.
