@@ -32,3 +32,7 @@ This addon inspects the security of https certificates and provides a quick and 
 
 Alternatives:  
 Calomel SSL Validation − does the same thing as SSleuth, but with a less intuitive interface.
+
+### [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
+Decentraleyes provides local alternatives to libraries that are usually hosted on CDNs that may track you. An easy install and forget extension that protects your privacy and speeds up browsing.  
+**[Pale Moon version](https://addons.palemoon.org/addon/decentraleyes/)**
