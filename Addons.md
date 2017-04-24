@@ -70,9 +70,10 @@ Waterfox built-in `network.http.referer.XOriginPolicy` preference − has the sa
 An addon that allows users to spoof the useragent of their browser including additional options that can be detected via JavaScript. Comes with a ton of additional features and options, many of which save users the trouble of tweaking about:config options.  
 In Pale Moon v0.9.5.5 can be installed using the Moon Tester Tool.  
 **Note:** rotating the profiles too often may cause the useragent and the JavaScript parameters to not match, it is therefore recommended to limit the amount of rotations to higher time frames.
-**Warning:** websites that use JavaScript will still be able to determine your real useragent if additional parameters are not spoofed, which means that spoofing your useragent globally is only going to make it easier for them to fingerprint you. Luckily, Random Agent Spoofer covers this by spoofing all the other stuff too.  
+**Warning:** websites that use JavaScript will still be able to determine your real useragent via headers if additional parameters are not spoofed, which means that spoofing your useragent globally is only going to make it easier for them to fingerprint you. Luckily, Random Agent Spoofer covers this by spoofing all the other stuff too.  
 **Warning 2:** spoofing the useragent to a different browser engine or OS may cause websites to display incorrectly.
 
 Alternatives:  
 User-Agent Switcher, Blender, et cetera − due to the two warnings mentioned above, these addons are not recommended because they spoof the useragent globally.  
-UAControl − spoofs the useragent on a per-site basis, but doesn't have the ability to spoof JavaScript detection.
+UAControl − spoofs the useragent on a per-site basis, but doesn't have the ability to spoof JavaScript detection.  
+Modify Headers − adds the ability to modify headers manually. Theoretically capable of doing what Random Agent Spoofer does, but much less convenient.
