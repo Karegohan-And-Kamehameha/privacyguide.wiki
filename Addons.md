@@ -17,3 +17,10 @@ Alternatives:
 NoScript − a much less powerful script blocker with some additional capabilities of protection against XSS, cross-zone DNS attacks and clickjacking. It is a common misconception that these techniques are unique to NoScript, but in reality the authors just use buzzwords to conceal functionality that is already present in uMatrix.  
 RequestPolicy Continued − a content source manager without diversification by types of content. It was useful before uMatrix got ported to Firefox, but has lost its uses since.  
 Policeman − a powerful content control manager that has most of the functionality of uMatrix, but without the matrix interface.
+
+### [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/?src=search)  
+An addon by the EFF that redirects http websites to their https versions where supported. It also contains an SSL observatory that verifies the integrity of https certificates within the browser.  
+**Pale Moon alternative:** [Encrypted Web](https://addons.palemoon.org/extensions/encrypted-web/)
+
+Alternatives:  
+Smart HTTPS − unlike HTTPS Everywhere that uses a whitelist, this addon attempts to connect to every website via https and reverts back to http if the website doesn't load correctly. Despite the information mentioned in the header, this addon can be used together with HTTPS Everywhere, but it may break the functionality of websites and is therefore not recommended.
