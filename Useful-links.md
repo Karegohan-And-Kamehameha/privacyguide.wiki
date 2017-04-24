@@ -8,3 +8,4 @@
 * [Extended anonymity tests](https://whoer.net/)
 * [Browser fingerprinting test](https://panopticlick.eff.org/)
 * [Cache tracking checker](http://lucb1e.com/rp/cookielesscookies/)
+* [Browserleaks.com](https://browserleaks.com/) − a whole range of tests using various fingerprinting techniques
