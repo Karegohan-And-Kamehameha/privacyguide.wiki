@@ -78,6 +78,10 @@ User-Agent Switcher, Blender, et cetera − due to the two warnings mentioned ab
 UAControl − spoofs the useragent on a per-site basis, but doesn't have the ability to spoof JavaScript detection.  
 Modify Headers − adds the ability to modify headers manually. Theoretically capable of doing what Random Agent Spoofer does, but much less convenient.
 
+### [Pure URL](https://addons.mozilla.org/en-US/firefox/addon/pure-url/)
+Pure URL cleans junk fields from links that can be used to track you. Examples of such fields include `utm_source, utm_medium, utm_term, utm_content, utm_campaign`, but the list is open and easily customizable.  
+**Can be installed in Pale Moon using the Moon Tester Tool.**
+
 ### [Keefox](https://addons.mozilla.org/En-us/firefox/addon/keefox/)
 The most feature rich addon that helps integrate the KeePass password manager with Waterfox. Capable of generating passwords on the go, saving entered passwords and automatically logging into websites. It is extremely important to create unique and strong passwords for every website in order to stay secure and protect your privacy and KeePass seems to be the best solution for this problem.  
 **Pale Moon alternatives:**  
