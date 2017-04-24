@@ -59,9 +59,17 @@ The most advanced and feature rich proxy manager extension. Supports multiple ht
 
 Alternatives: there are many, many simpler proxy managers on AMO, many of which try to fetch lists automatically or are not vendor neutral, but unless the addon is made by your VPN provider, they are not recommended for use due to both lesser functionality and often privacy concerns.
 
-### [Smart Referer](https://addons.mozilla.org/en-US/firefox/addon/smart-referer/?src=search)
+### [Smart Referer](https://addons.mozilla.org/en-US/firefox/addon/smart-referer/)
 Spoofs the referrer when visiting links that lead to third party websites to prevent them from knowing where you came from. Also works in Pale Moon.
 
 Alternatives:  
 RefControl − while RefControl does seem to have a more ergonomic interface, the way it handles spoofing often breaks websites with content hosted on third party servers, such as videos and requires those to be fixed manually.  
 Waterfox built-in `network.http.referer.XOriginPolicy` preference − has the same problems as RefControl and does not include a whitelist, which makes fixing broken websites impossible.
+
+### [UAControl](https://addons.mozilla.org/en-US/firefox/addon/uacontrol/)
+An addon that allows users to manage the useragent of their browser on a per-site basis. Also works in Pale Moon.  
+**Warning:** websites that use JavaScript will still be able to determine your real useragent, which means that spoofing your useragent globally is only going to make it easier for them to fingerprint you, therefore it is recommended to only spoof the useragent for select websites or when JavaScript is disabled.  
+**Warning 2:** spoofing the useragent to a different browser engine or OS may cause websites to display incorrectly.
+
+Alternatives:  
+User-Agent Switcher, Random Agent Spoofer, Blender, et cetera − due to the two warnings mentioned above, these addons are not recommended because they spoof the useragent globally.
