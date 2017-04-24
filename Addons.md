@@ -49,4 +49,7 @@ Deletes cookies that were set by websites which are no longer used. Has two whit
 An advanced cookie manager that allows users to find, view, edit and change the parameters of cookies. Also works in Pale Moon.
 
 ### [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/?src=search)
-An addon that shows the flag of the country where the website is hosted in the address bar. Important for reconizing websites hosted in US, UK and Fourteen Eyes Countries. Also works in Pale Moon.
+An addon that shows the flag of the country where the website is hosted in the address bar. Important for recognizing websites hosted in US, UK and Fourteen Eyes Countries. Also works in Pale Moon.
+
+### [FlashHider](https://addons.mozilla.org/en-US/firefox/addon/flashhider/?src=search)
+FlashHider hides the presence of Flash in your browser from websites that are not whitelisted in its settings. FlashHider does not replace a content blocker, because it doesn't block flash from running, but only hides its presence. It is useful to avoid being fingerprinted by the flash version installed and to force websites to use HTML5, if supported. The addon installs in Pale Moon, but does not seem to work correctly.
