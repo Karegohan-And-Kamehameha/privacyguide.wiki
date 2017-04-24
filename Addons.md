@@ -77,3 +77,20 @@ Alternatives:
 User-Agent Switcher, Blender, et cetera − due to the two warnings mentioned above, these addons are not recommended because they spoof the useragent globally.  
 UAControl − spoofs the useragent on a per-site basis, but doesn't have the ability to spoof JavaScript detection.  
 Modify Headers − adds the ability to modify headers manually. Theoretically capable of doing what Random Agent Spoofer does, but much less convenient.
+
+### [Keefox](https://addons.mozilla.org/En-us/firefox/addon/keefox/)
+The most feature rich addon that helps integrate the KeePass password manager with Waterfox. Capable of generating passwords on the go, saving entered passwords and automatically logging into websites. It is extremely important to create unique and strong passwords for every website in order to stay secure and protect your privacy and KeePass seems to be the best solution for this problem.  
+**Pale Moon alternatives:**  
+v1.4.8.1 works in Pale Moon, sadly, it is much poorer in terms of features than the newer versions and can not exist in parallel with the newer version installed in Waterfox.  
+[PassIFox](https://addons.mozilla.org/en-US/firefox/addon/passifox/) works in Pale Moon and can coexist with Keefox, but it is very simple and doesn't have nearly as many features.  
+Another alternative method of using KeePass in Pale Moon involves installing an addon that makes the title bar display the URL of the website and a KeePass plugin that matches the URL field of the saved entries for autofill.
+
+Alternatives:  
+LastPass, Blur − addons that store the passwords databases on their servers. Even considering the databases are encrypted, storing your passwords on a third party server is not a good idea, because it provides additional attack vectors for attackers and may allow government agencies to subpoena these services to decrypt your passwords and compromise your security.
+
+### Honorable mentions
+Extensions in these category may be helpful, but have limited use cases and are therefore not recommended for everyday use.
+
+[Priv8](https://addons.mozilla.org/en-US/firefox/addon/priv8/) − provides sandboxes for tabs opened via the extension interface. May be useful when using multiple accounts of a service, but does not improve privacy when content policy is properly configured globally (using uMatrix, for example). Especially considering that recent versions of Waterfox already support similar functionality using [Tab Containers](https://testpilot.firefox.com/experiments/containers).
+
+[BetterPrivacy](https://addons.mozilla.org/en-US/firefox/addon/betterprivacy/) − deletes Flash LSOs on a periodic basis. Even if you have Flash enabled, it is highly recommended that you disable LSOs globally via the flash player settings, 99.9% of flash applications are going to work just fine with LSOs disabled, making this extension unnecessary.
