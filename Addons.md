@@ -24,3 +24,11 @@ An addon by the EFF that redirects http websites to their https versions where s
 
 Alternatives:  
 Smart HTTPS − unlike HTTPS Everywhere that uses a whitelist, this addon attempts to connect to every website via https and reverts back to http if the website doesn't load correctly. Despite the information mentioned in the header, this addon can be used together with HTTPS Everywhere, but it may break the functionality of websites and is therefore not recommended.
+
+### [SSleuth](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/?src=search)
+This addon inspects the security of https certificates and provides a quick and easy way to see if your connection is truly secure by providing a rating. Also allows more detailed inspection of the used protocols.  
+**Pale Moon alternative:** [CipherFox](https://addons.palemoon.org/addon/cipherfox/) − not as intuitive as SSleuth and requires basic knowledge of crypto to understand, but performs the same function.  
+**Note:** it is possible to install an older version of SSleuth on Pale Moon, but that is not recommended, because the aforementioned version does not identify the protocols correctly and will only cause confusion.
+
+Alternatives:  
+Calomel SSL Validation − does the same thing as SSleuth, but with a less intuitive interface.
