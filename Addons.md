@@ -36,3 +36,7 @@ Calomel SSL Validation − does the same thing as SSleuth, but with a less intui
 ### [Decentraleyes](https://addons.mozilla.org/en-US/firefox/addon/decentraleyes/)
 Decentraleyes provides local alternatives to libraries that are usually hosted on CDNs that may track you. An easy install and forget extension that protects your privacy and speeds up browsing.  
 **[Pale Moon version](https://addons.palemoon.org/addon/decentraleyes/)**
+
+### [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/?src=search)
+Blocks browser fingerprinting that uses the HTML5 canvas API by spoofing or blocking the readouts.  
+**Pale Moon alternative:** no addon required, set `canvas.poisondata` to `true` in about:config.
