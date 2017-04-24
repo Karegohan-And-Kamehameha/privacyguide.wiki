@@ -53,3 +53,15 @@ An addon that shows the flag of the country where the website is hosted in the a
 
 ### [FlashHider](https://addons.mozilla.org/en-US/firefox/addon/flashhider/?src=search)
 FlashHider hides the presence of Flash in your browser from websites that are not whitelisted in its settings. FlashHider does not replace a content blocker, because it doesn't block flash from running, but only hides its presence. It is useful to avoid being fingerprinted by the flash version installed and to force websites to use HTML5, if supported. Obviously, only required for those who have Flash installed. Also works in Pale Moon.
+
+### [FoxyProxy Standard](https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/)
+The most advanced and feature rich proxy manager extension. Supports multiple http, https and socks proxies with advanced rules. Also works in Pale Moon.
+
+Alternatives: there are many, many simpler proxy managers on AMO, many of which try to fetch lists automatically or are not vendor neutral, but unless the addon is made by your VPN provider, they are not recommended for use due to both lesser functionality and often privacy concerns.
+
+### [Smart Referer](https://addons.mozilla.org/en-US/firefox/addon/smart-referer/?src=search)
+Spoofs the referrer when visiting links that lead to third party websites to prevent them from knowing where you came from. Also works in Pale Moon.
+
+Alternatives:  
+RefControl − while RefControl does seem to have a more ergonomic interface, the way it handles spoofing often breaks websites with content hosted on third party servers, such as videos and requires those to be fixed manually.  
+Waterfox built-in `network.http.referer.XOriginPolicy` preference − has the same problems as RefControl and does not include a whitelist, which makes fixing broken websites impossible.
