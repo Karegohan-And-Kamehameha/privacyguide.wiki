@@ -47,3 +47,6 @@ Deletes cookies that were set by websites which are no longer used. Has two whit
 
 ### [Cookies Manager+](https://addons.mozilla.org/en-US/firefox/addon/cookies-manager-plus/?src=search)
 An advanced cookie manager that allows users to find, view, edit and change the parameters of cookies. Also works in Pale Moon.
+
+### [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/?src=search)
+An addon that shows the flag of the country where the website is hosted in the address bar. Important for reconizing websites hosted in US, UK and Fourteen Eyes Countries. Also works in Pale Moon.
