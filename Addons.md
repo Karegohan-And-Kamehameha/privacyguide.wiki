@@ -9,7 +9,7 @@ Adblock Latitude − a fork of Adblock Plus for Pale Moon. Without acceptable ad
 Ghostery − a tracker blocker made by an ad company, that [tracks you](https://lifehacker.com/ad-blocking-extension-ghostery-actually-sells-data-to-a-514417864). To be avoided.  
 Disconnect, Privacy Badger, Waterfox built-in tracking protection − these are good tracker blockers, but they are not needed and will only slow down your browser if you are already using uBlock Origin with all of the relevant lists.
 
-### [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/?src=search)
+### [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/)
 A granulated script blocker and content control manager from the authors of uBlock Origin. Probably the most important addon for security and privacy. Also works in Pale Moon.  
 Recommended settings: everything except css and images globally blocked by default, if websites don't load properly, unlock first party content and, if needed, other content sources one by one. Be sure to also enable blocking of hyperlink auditing and local storage deletion in the settings and activate the hosts files for blocking trackers and malware.
 
@@ -18,14 +18,14 @@ NoScript − a much less powerful script blocker with some additional capabiliti
 RequestPolicy Continued − a content source manager without diversification by types of content. It was useful before uMatrix got ported to Firefox, but has lost its uses since.  
 Policeman − a powerful content control manager that has most of the functionality of uMatrix, but without the matrix interface.
 
-### [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/?src=search)  
+### [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)  
 An addon by the EFF that redirects http websites to their https versions where supported. It also contains an SSL observatory that verifies the integrity of https certificates within the browser.  
 **Pale Moon alternative:** [Encrypted Web](https://addons.palemoon.org/extensions/encrypted-web/)
 
 Alternatives:  
 Smart HTTPS − unlike HTTPS Everywhere that uses a whitelist, this addon attempts to connect to every website via https and reverts back to http if the website doesn't load correctly. Despite the information mentioned in the header, this addon can be used together with HTTPS Everywhere, but it may break the functionality of websites and is therefore not recommended.
 
-### [SSleuth](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/?src=search)
+### [SSleuth](https://addons.mozilla.org/en-US/firefox/addon/ssleuth/)
 This addon inspects the security of https certificates and provides a quick and easy way to see if your connection is truly secure by providing a rating. Also allows more detailed inspection of the used protocols.  
 **Pale Moon alternative:** [CipherFox](https://addons.palemoon.org/addon/cipherfox/) − not as intuitive as SSleuth and requires basic knowledge of crypto to understand, but performs the same function.  
 **Note:** it is possible to install an older version of SSleuth on Pale Moon, but that is not recommended, because the aforementioned version does not identify the protocols correctly and will only cause confusion.
@@ -37,21 +37,21 @@ Calomel SSL Validation − does the same thing as SSleuth, but with a less intui
 Decentraleyes provides local alternatives to libraries that are usually hosted on CDNs that may track you. An easy install and forget extension that protects your privacy and speeds up browsing.  
 **[Pale Moon version](https://addons.palemoon.org/addon/decentraleyes/)**
 
-### [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/?src=search)
+### [CanvasBlocker](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/)
 Blocks browser fingerprinting that uses the HTML5 canvas API by spoofing or blocking the readouts.  
 **Pale Moon alternative:** no addon required, set `canvas.poisondata` to `true` in about:config.
 
-### [Self-Destructing Cookies](https://addons.mozilla.org/en-US/firefox/addon/self-destructing-cookies/?src=search)
+### [Self-Destructing Cookies](https://addons.mozilla.org/en-US/firefox/addon/self-destructing-cookies/)
 Deletes cookies that were set by websites which are no longer used. Has two whitelists which can keep cookies from selected websites for the session or forever.  
 **Pale moon alternatives:** [Cookies Exterminator](https://addons.mozilla.org/en-US/firefox/addon/cookies-exterminator/), [Crush Those Cookies](https://addons.palemoon.org/addon/crush-those-cookies/)
 
-### [Cookies Manager+](https://addons.mozilla.org/en-US/firefox/addon/cookies-manager-plus/?src=search)
+### [Cookies Manager+](https://addons.mozilla.org/en-US/firefox/addon/cookies-manager-plus/)
 An advanced cookie manager that allows users to find, view, edit and change the parameters of cookies. Also works in Pale Moon.
 
-### [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/?src=search)
+### [Flagfox](https://addons.mozilla.org/en-US/firefox/addon/flagfox/)
 An addon that shows the flag of the country where the website is hosted in the address bar. Important for recognizing websites hosted in US, UK and Fourteen Eyes Countries. Also works in Pale Moon.
 
-### [FlashHider](https://addons.mozilla.org/en-US/firefox/addon/flashhider/?src=search)
+### [FlashHider](https://addons.mozilla.org/en-US/firefox/addon/flashhider/)
 FlashHider hides the presence of Flash in your browser from websites that are not whitelisted in its settings. FlashHider does not replace a content blocker, because it doesn't block flash from running, but only hides its presence. It is useful to avoid being fingerprinted by the flash version installed and to force websites to use HTML5, if supported. Obviously, only required for those who have Flash installed. Also works in Pale Moon.
 
 ### [FoxyProxy Standard](https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/)
@@ -98,3 +98,7 @@ Extensions in these category may be helpful, but have limited use cases and are 
 [Priv8](https://addons.mozilla.org/en-US/firefox/addon/priv8/) − provides sandboxes for tabs opened via the extension interface. May be useful when using multiple accounts of a service, but does not improve privacy when content policy is properly configured globally (using uMatrix, for example). Especially considering that recent versions of Waterfox already support similar functionality using [Tab Containers](https://testpilot.firefox.com/experiments/containers).
 
 [BetterPrivacy](https://addons.mozilla.org/en-US/firefox/addon/betterprivacy/) − deletes Flash LSOs on a periodic basis. Even if you have Flash enabled, it is highly recommended that you disable LSOs globally via the flash player settings, 99.9% of flash applications are going to work just fine with LSOs disabled, making this extension unnecessary.
+
+## Userscripts  
+### [Anti-adblock killer Reek](https://github.com/reek/anti-adblock-killer)
+This userscript helps combat websites that employ techniques that prevent them from functioning when an ad blocking extension is detected. Meant to be used together with the corresponding ad blocking list.
