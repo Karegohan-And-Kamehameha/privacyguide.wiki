@@ -1,4 +1,4 @@
-This page contains a comprehensive list of addons that are recommended to enhance your privacy whilst browsing the internet. Alternatives for some of the addons are also provided, but for obvious reasons all of them could not be listed. By default the addons are listed for Waterfox with Pale Moon alternatives mentioned where relevant.
+This page contains a comprehensive list of addons that are recommended to enhance your privacy whilst browsing the internet. Alternatives for some of the addons are also provided, but for obvious reasons all of them could not be listed. By default the addons are listed for Waterfox with Pale Moon alternatives mentioned where relevant. If alternatives are listed, only use one of the addons mentioned in the section, the recommended addon is the one that starts the section.
 
 ### [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/)  
 The most efficient ad blocker and tracker blocker in existence. Be sure to activate all of the lists relevant for your region and check the additional privacy enhancing settings in the dashboard. Also works with Pale Moon.
@@ -8,3 +8,12 @@ Adblock Plus − a less efficient ad blocker that doesn't parse the lists proper
 Adblock Latitude − a fork of Adblock Plus for Pale Moon. Without acceptable ads, but still not efficient.  
 Ghostery − a tracker blocker made by an ad company, that [tracks you](https://lifehacker.com/ad-blocking-extension-ghostery-actually-sells-data-to-a-514417864). To be avoided.  
 Disconnect, Privacy Badger, Waterfox built-in tracking protection − these are good tracker blockers, but they are not needed and will only slow down your browser if you are already using uBlock Origin with all of the relevant lists.
+
+### [uMatrix](https://addons.mozilla.org/en-US/firefox/addon/umatrix/?src=search)
+A granulated script blocker and content control manager from the authors of uBlock Origin. Probably the most important addon for security and privacy. Also works in Pale Moon.  
+Recommended settings: everything except css and images globally blocked by default, if websites don't load properly, unlock first party content and, if needed, other content sources one by one. Be sure to also enable blocking of hyperlink auditing and local storage deletion in the settings and activate the hosts files for blocking trackers and malware.
+
+Alternatives:  
+NoScript − a much less powerful script blocker with some additional capabilities of protection against XSS, cross-zone DNS attacks and clickjacking. It is a common misconception that these techniques are unique to NoScript, but in reality the authors just use buzzwords to conceal functionality that is already present in uMatrix.  
+RequestPolicy Continued − a content source manager without diversification by types of content. It was useful before uMatrix got ported to Firefox, but has lost its uses since.  
+Policeman − a powerful content control manager that has most of the functionality of uMatrix, but without the matrix interface.
