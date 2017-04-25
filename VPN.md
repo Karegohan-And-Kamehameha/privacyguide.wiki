@@ -25,6 +25,25 @@ A: [RTFM](https://openvpn.net/index.php/open-source/documentation/manuals/65-ope
 ### Q: What is the difference between UDP and TCP for VPN?
 A: They are different transport layer protocols with significant variance in header structure and functionality. UDP is very simple, while TCP is more sophisticated, it also sends ACKs of all the packets that have been received to confirm that the data has been delivered, but since the majority of the traffic that is encapsulated within the VPN packets it already using TCP, this additional verification is not needed. Generally, because UDP is so simple, it tends to work faster than TCP and should be the protocol of choice, unless you are on a network with a restrictive firewall that blocks UDP traffic.
 
+### Q: What are IP leaks and how do I prevent them?
+A: IP leaks are events that cause the leakage of your real IP address to a server and/or the leakage of part of your traffic in unencrypted form to your ISP. IP leaks can generally be divided into four categories: DNS leaks, IPv6 leaks, reconnection leaks and WebRTC leaks. According to [tests](https://vpntesting.info/) most VPN services leak, but the truth is: it doesn't really matter, because all of these leaks can be prevented by properly configuring your setup.
+
+**1. DNS Leaks.**  
+DNS leaks happen when a DNS resolution request is sent through the DNS server configured in your system instead of the one on the VPN server. The easiest and safest way to prevent DNS leaks is to set up [DNSCrypt](https://dnscrypt.org/), that way even if your VPN leaks DNS requests, the only thing that leaks are going to be encrypted DNS requests to servers run by freedom respecting companies and privacy enthusiasts. No identifiable information and no way for your ISP to spy on you. The easiest way to set up DNSCrypt on Windows is to use [Simple DNSCrypt](https://simplednscrypt.org/).  
+If you would still rather only use your VPN's DNS servers, you can add the following line to your .ovpn config file:  
+`block-outside-dns`  
+However, this method did not work in my case and prevented me from establishing a connection with the VPN altogether.  
+For other methods of preventing DNS leaks, read [this guide](https://www.dnsleaktest.com/how-to-fix-a-dns-leak.html).
+
+**2. IPv6 Leaks.**  
+IPv6 leaks happen when some or all of the IPv6 traffic is not routed through the VPN. This can happen for various reasons, but the easiest way to fix the problem is by disabling IPv6 altogether. Don't worry, unless your ISP doesn't support IPv4, your internet connection is going to work just fine without it.
+
+**3. Reconnection Leaks.**  
+Reconnection leaks happen when the connection to a VPN server is lost and some of the traffic that previously went through the VPN end up going through the open channel. The way to prevent them is by setting up a killswitch, which is going to terminate your internet connection or the programs of your choice if it detects that the connection to a VPN server has been lost. A simple open source program to do that on Windows has been described in [this Torrentfreak article](https://torrentfreak.com/how-to-shut-down-utorrent-automatically-when-your-vpn-disconnects-130707/).
+
+**4. WebRTC Leaks.**  
+WebRTC leaks can happen when the corresponding function is used in a browser that supports it. For a way to fix WebRTC leaks in Waterfox refer to the [Browser settings section](https://github.com/Karegohan-And-Kamehameha/privacyguide/wiki/Browser-settings#webrtc) of this guide.
+
 ### Q: Why do websites show my local time instead of the time of the VPN server I'm connected to?
 A: Websites do not use your location to determine the timezone, they know your system time and it can be used to determine your timezone and even fingerprint you by logging the difference between your system clock and a reference clock.  
 To alleviate the issue you can set your system timezone to that of your VPN server location or run your browser in an environment with a different timezone. On Windows that can be done by creating a batch file with the following lines in the folder, where your browser is located:
