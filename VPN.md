@@ -1,4 +1,4 @@
-There are a lot of guides out there that cover the basics of using a VPN, I am not going to do this here. Instead, the focus of this section is going to be answering some of the more advanced questions that may surface when using a VPN.
+There are a lot of guides out there that cover the basics of using a VPN, I am not going to do this here. Instead, the focus of this section is going to be answering some of the more advanced questions that may surface when using a VPN. Many of there answers are the ones I have actually provided on Reddit, while others cover some of the more general areas.
 
 ### Q: How do I choose a safe and reliable VPN?
 A: First off, go take a look at Thatoneprivacyguy's [comparison chart](https://thatoneprivacysite.net/vpn-comparison-chart/). There is a lot of information you can get from one place that can help you narrow down the amount of choices. Additionally, Torrentfreak has recently conducted an [interview](https://torrentfreak.com/vpn-services-anonymous-review-2017-170304/) with all of the major VPN providers. If a VPN service is not listed there or a company's answers show that it doesn't care about privacy, it's probably best to stay away from it. Privacytools also has a [list](https://privacytoolsio.github.io/privacytools.io/) of some reliable VPN providers, but it doesn't necessarily mean that you have to choose one of them.  
@@ -30,3 +30,19 @@ A: The answer to this problem is split tunneling. Many VPN clients come with thi
 To do it on your DD-WRT router, follow [this guide](https://www.ivpn.net/knowledgebase/124/DD-WRT---How-do-I-exclude-hosts-or-bypass-VPN-tunnel.html).  
 To do it on Windows open the registry editor and add a key in the following format:  
 `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\Tcpip\Parameters\PersistentRoutes\\[ip address of host you want to bypass],255.255.255.255,[IP address of your gateway],1`
+
+### Q: How come VPNs can charge so little compared to ISPs for the same amount of bandwidth per month?
+A: ISPs need a shitload of infrastructure to function, including routers in buildings, hubs in telecommunication centers, etc. Additionally they are subject to a HUGE amount of governmental scrutiny, there are entire sections in codexes and standards that are written solely for regulation of telecommunication companies.  
+On the other hand, pretty much anyone who can afford buying a few servers, or even renting a few VPSs can be a VPN provider.
+
+### Q: How do browser VPNs compare to client VPNs? What will happen if I use both? Are there any benefits to doing that?
+A: There is no such thing as a browser VPN, VPNs work on the transport layer, while browsers work on the application layer. Anything that is advertised as a "browser VPN" is in fact just a proxy. If you use a chain of a VPN and a proxy, the traffic to the proxy will go through your VPN and everything after that will also go through the proxy, services are going to recognize your external IP as that of the proxy.  
+It is not going to break anything, but it will be slower than using just one or the other, especially if the locations of the VPN and the proxy are far apart. As for privacy and security, it is overkill for anything that is not criminally illegal and is unlikely to save you from the feds for anything that is.
+
+### Q: I am using OpenVPN on Windows and my tunnel is slow, what can I do to optimize the speed?
+For VPN over UDP, add the following lines to your .ovpn config file:  
+`sndbuf 393216`  
+`rcvbuf 393216`  
+`push "sndbuf 393216"`  
+`push "rcvbuf 393216"`  
+For a more detailed solution to speeding up your VPN, read [this guide](http://winaero.com/blog/speed-up-openvpn-and-get-faster-speed-over-its-channel/).
