@@ -26,5 +26,11 @@ Safebrowsing uses Google services to verify that links don't lead to malware and
 ### Geolocation
 Geolocation is used for location aware browsing, which is an obvious threat to privacy. To disable geolocation, set `browser.search.geoip.url` to blank, `geo.wifi.uri` to blank, and `geo.enabled` to `false`.
 
+### Tabs Crash Reporting
+Reports when tabs crash. To disable crash reporting set `browser.tabs.crashReporting.sendReport` to `false`.
+
+### Device sensors
+Read [this article](https://blog.lukaszolejnik.com/stealing-sensitive-browser-data-with-the-w3c-ambient-light-sensor-api/) if you want to learn how device sensors can be used to violate your privacy. To disable device sensors set `device.sensors.enabled` to `false`.
+
 ### WebGL
 According to some sources, WebGL can be used to fingerprint your browser by generating a report hash. This technique can be tested [here](https://browserleaks.com/webgl). To disable WebGL set `webgl.disabled` to `true`.
