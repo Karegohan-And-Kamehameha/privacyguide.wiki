@@ -1,5 +1,5 @@
 ### Overview
-This section covers about:config setting that enhance privacy. Many of these settings can be set via the browser options page/window or in the settings of privacy addons, such as uBlock Origin and Random Agent Spoofer, others can not be accessed from anywhere else. Please note that some of these settings disable certain functions of the browser that may be useful, but are usually not required for general purpose browsing. Be mindful of what you disable. Below are the settings for Waterfox, but most of them are also relevant for Pale Moon, if a setting is not present in Pale Moon, it usually means that the feature is not implemented there and there is no need to create a new setting for it.
+This section covers about:config setting that enhance privacy. Many of these settings can be set via the browser options page/window or in the settings of privacy addons, such as uBlock Origin and Random Agent Spoofer, others can not be accessed from anywhere else. Please note that some of these settings disable certain functions of the browser that may be useful, but are usually not required for general purpose browsing, however, unlike many other guides out there, these settings are a compromise between privacy and sanity, therefore settings that don't harm privacy too much and hinder usability a lot are left unchanged. Nevertheless, you are encouraged to be mindful of what you disable. Below are the settings for Waterfox, but most of them are also relevant for Pale Moon, if a setting is not present in Pale Moon, it usually means that the feature is not implemented there and there is no need to create a new setting for it.
 
 ### Beacon
 An HTML5 technique used primarily for tracking. Set `beacon.enabled` to `false`.
@@ -22,6 +22,9 @@ Safebrowsing uses Google services to verify that links don't lead to malware and
 `browser.safebrowsing.downloads.remote.enabled`  
 `browser.safebrowsing.malware.enabled`  
 `browser.safebrowsing.phishing.enabled`
+
+### Geolocation
+Geolocation is used for location aware browsing, which is an obvious threat to privacy. To disable geolocation, set `browser.search.geoip.url` to blank, `geo.wifi.uri` to blank, and `geo.enabled` to `false`.
 
 ### WebGL
 According to some sources, WebGL can be used to fingerprint your browser by generating a report hash. This technique can be tested [here](https://browserleaks.com/webgl). To disable WebGL set `webgl.disabled` to `true`.
