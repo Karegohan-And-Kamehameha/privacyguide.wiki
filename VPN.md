@@ -12,7 +12,7 @@ A: Some VPN services provide a [Warrant Canary](https://en.wikipedia.org/wiki/Wa
 A: OpenVPN should always be chosen over any proprietary clients a service provides. Most of those clients are built on top of OpenVPN, they consume more resources, are generally slower, offer less flexibility in terms of configuration, and often raise privacy concerns. The OpenVPN-GUI installer for Windows, as well as Linux packages, can be found [here](https://openvpn.net/index.php/open-source/downloads.html).
 
 ### Q: I am using OpenVPN on Windows and my tunnel is slow, what can I do to optimize the speed?
-For VPN over UDP, add the following lines to your .ovpn config file:  
+A: For VPN over UDP, add the following lines to your .ovpn config file:  
 `sndbuf 393216`  
 `rcvbuf 393216`  
 `push "sndbuf 393216"`  
@@ -26,7 +26,7 @@ A: [RTFM](https://openvpn.net/index.php/open-source/documentation/manuals/65-ope
 A: They are different transport layer protocols with significant variance in header structure and functionality. UDP is very simple, while TCP is more sophisticated, it also sends ACKs of all the packets that have been received to confirm that the data has been delivered, but since the majority of the traffic that is encapsulated within the VPN packets it already using TCP, this additional verification is not needed. Generally, because UDP is so simple, it tends to work faster than TCP and should be the protocol of choice, unless you are on a network with a restrictive firewall that blocks UDP traffic.
 
 ### Q: Why do websites show my local time instead of the time of the VPN server I'm connected to?
-Websites do not use your location to determine the timezone, they know your system time and it can be used to determine your timezone and even fingerprint you by logging the difference between your system clock and a reference clock.  
+A: Websites do not use your location to determine the timezone, they know your system time and it can be used to determine your timezone and even fingerprint you by logging the difference between your system clock and a reference clock.  
 To alleviate the issue you can set your system timezone to that of your VPN server location or run your browser in an environment with a different timezone. On Windows that can be done by creating a batch file with the following lines in the folder, where your browser is located:
 
 `SET TZ=GMT[+-n, where n is the inverse of the VPN timezone]`  
@@ -66,4 +66,4 @@ A: There is no such thing as a browser VPN, VPNs work on the transport layer, wh
 It is not going to break anything, but it will be slower than using just one or the other, especially if the locations of the VPN and the proxy are far apart. As for privacy and security, it is overkill for anything that is not criminally illegal and is unlikely to save you from the feds for anything that is.
 
 ### Q: What is the difference between a private VPN and a corporate VPN?
-Corporate VPNs have a completely different use case, they usually aren't used as proxies for private access to the internet, but instead create a secure tunnel between the branching offices of a company. In many ways this is what the technology was originally created for.
+A: Corporate VPNs have a completely different use case, they usually aren't used as proxies for private access to the internet, but instead create a secure tunnel between the branching offices of a company. In many ways this is what the technology was originally created for.
