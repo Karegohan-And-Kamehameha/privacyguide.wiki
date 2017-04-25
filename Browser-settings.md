@@ -69,5 +69,9 @@ Disable all the social junk in the browser. Set `social.remote-install.enabled` 
 ### WebGL
 According to some sources, WebGL can be used to fingerprint your browser by generating a report hash. This technique can be tested [here](https://browserleaks.com/webgl). To disable WebGL set `webgl.disabled` to `true`.
 
+### WebRTC
+WebRTC has not one, but two privacy issues associated with it. The one that's usually spoken about is IP leakage. This issue can be alleviated in Waterfox without completely disabling WebRTC by setting `media.peerconnection.ice.no_host` to `true`.  
+The second issue is much less known and involves fingerprinting your browser by unique device hash enumeration. A test of this technique, as well as additional information on the issue can be found [here](https://browserleaks.com/webrtc) and there does not seem to be a way around it without completely disabling WebRTC. To disable WebRTC and Media Devices set `media.peerconnection.enabled` to `false` and `media.navigator.enabled` to `false`.
+
 ### Fonts
 Check out [this test](https://browserleaks.com/fonts) to see how your fonts can be fingerprinted. Simply limiting the amount of detectable fonts doesn't solve the problem, because the way even one font is rendered can still be used for fingerprinting and can cause websites to look uglier or even certain languages not to work properly, therefore settings that limit the amount of fonts are not included.
