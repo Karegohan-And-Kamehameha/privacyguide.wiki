@@ -32,5 +32,11 @@ Reports when tabs crash. To disable crash reporting set `browser.tabs.crashRepor
 ### Device sensors
 Read [this article](https://blog.lukaszolejnik.com/stealing-sensitive-browser-data-with-the-w3c-ambient-light-sensor-api/) if you want to learn how device sensors can be used to violate your privacy. To disable device sensors set `device.sensors.enabled` to `false`.
 
+### Battery
+The battery status of your device can be used to fingerprint you. To disable the browser tracking of the battery status set `dom.battery.enabled` to `false`.
+
+### Website monitoring of clipboard and context menu
+By default, websites know when you copy parts of the page into the clipboard or open a context menu. To prevent this behavior set `dom.event.clipboardevents.enabled` and `dom.event.contextmenu.enabled` to `false`.
+
 ### WebGL
 According to some sources, WebGL can be used to fingerprint your browser by generating a report hash. This technique can be tested [here](https://browserleaks.com/webgl). To disable WebGL set `webgl.disabled` to `true`.
