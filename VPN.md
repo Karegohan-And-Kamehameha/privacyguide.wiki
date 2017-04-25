@@ -64,3 +64,6 @@ On the other hand, pretty much anyone who can afford buying a few servers, or ev
 ### Q: How do browser VPNs compare to client VPNs? What will happen if I use both? Are there any benefits to doing that?
 A: There is no such thing as a browser VPN, VPNs work on the transport layer, while browsers work on the application layer. Anything that is advertised as a "browser VPN" is in fact just a proxy. If you use a chain of a VPN and a proxy, the traffic to the proxy will go through your VPN and everything after that will also go through the proxy, services are going to recognize your external IP as that of the proxy.  
 It is not going to break anything, but it will be slower than using just one or the other, especially if the locations of the VPN and the proxy are far apart. As for privacy and security, it is overkill for anything that is not criminally illegal and is unlikely to save you from the feds for anything that is.
+
+### Q: What is the difference between a private VPN and a corporate VPN?
+Corporate VPNs have a completely different use case, they usually aren't used as proxies for private access to the internet, but instead create a secure tunnel between the branching offices of a company. In many ways this is what the technology was originally created for.
