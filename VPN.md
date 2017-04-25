@@ -24,3 +24,9 @@ A: Using a dedicated VPS as a VPN or SSH tunnel is not a very good idea.
 In conclusion, there are only two good reasons why one would want to use a VPS server as a VPN or SSH tunnel for personal use and those are the following:
 1. You live in China or another authoritarian country, the government of which actively blocks VPN providers.  
 2. You already have a VPS for other stuff, so you might as well use it as a VPN to save some money.
+
+### Q: How do I purchase games on Steam without the risk of getting banned, use Netflix, 4chan or some other service that actively blocks VPNs?
+A: The answer to this problem is split tunneling. Many VPN clients come with this function built in, but even if yours doesn't, you can still do it on the system level. If you're using OpenVPN, doing it in the configs is also an option.  
+To do it on your DD-WRT router, follow [this guide](https://www.ivpn.net/knowledgebase/124/DD-WRT---How-do-I-exclude-hosts-or-bypass-VPN-tunnel.html).  
+To do it on Windows open the registry editor and add a key in the following format:  
+`HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\Tcpip\Parameters\PersistentRoutes\\[ip address of host you want to bypass],255.255.255.255,[IP address of your gateway],1`
