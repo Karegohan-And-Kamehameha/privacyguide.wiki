@@ -8,6 +8,32 @@ Don't forget that privacy isn't the only concern when using a VPN, speed and fea
 ### Q: How do I know a VPN provider hasn't been compromised and gagged by a court order?
 A: Some VPN services provide a [Warrant Canary](https://en.wikipedia.org/wiki/Warrant_canary) which states that they have not been gagged and promise to change it to a blank statement if they are. Whether or not they will actually do it is another question, but there is no legal ground for government agencies to stop them from doing it.
 
+### Q: Should I use OpenVPN or the client of my VPN provider?
+A: OpenVPN should always be chosen over any proprietary clients a service provides. Most of those clients are built on top of OpenVPN, they consume more resources, are generally slower, offer less flexibility in terms of configuration, and often raise privacy concerns. The OpenVPN-GUI installer for Windows, as well as Linux packages, can be found [here](https://openvpn.net/index.php/open-source/downloads.html).
+
+### Q: I am using OpenVPN on Windows and my tunnel is slow, what can I do to optimize the speed?
+For VPN over UDP, add the following lines to your .ovpn config file:  
+`sndbuf 393216`  
+`rcvbuf 393216`  
+`push "sndbuf 393216"`  
+`push "rcvbuf 393216"`  
+For a more detailed solution to speeding up your VPN, read [this guide](http://winaero.com/blog/speed-up-openvpn-and-get-faster-speed-over-its-channel/).
+
+### Q: I have a question about configuring OpenVPN...
+A: [RTFM](https://openvpn.net/index.php/open-source/documentation/manuals/65-openvpn-20x-manpage.html).
+
+### Q: What is the difference between UDP and TCP for VPN?
+A: They are different transport layer protocols with significant variance in header structure and functionality. UDP is very simple, while TCP is more sophisticated, it also sends ACKs of all the packets that have been received to confirm that the data has been delivered, but since the majority of the traffic that is encapsulated within the VPN packets it already using TCP, this additional verification is not needed. Generally, because UDP is so simple, it tends to work faster than TCP and should be the protocol of choice, unless you are on a network with a restrictive firewall that blocks UDP traffic.
+
+### Q: Why do websites show my local time instead of the time of the VPN server I'm connected to?
+Websites do not use your location to determine the timezone, they know your system time and it can be used to determine your timezone and even fingerprint you by logging the difference between your system clock and a reference clock.  
+To alleviate the issue you can set your system timezone to that of your VPN server location or run your browser in an environment with a different timezone. On Windows that can be done by creating a batch file with the following lines in the folder, where your browser is located:
+
+`SET TZ=GMT[+-n, where n is the inverse of the VPN timezone]`  
+`START [browser_name.exe]`  
+`exit`  
+Pay attention that the Set TZ variable has to be the inverse of the timezone you are trying to get. For example, to get the Central European time of GMT+2, you have to use the line `SET TZ=GMT-2`.
+
 ### Q: What are the pros and cons of getting a VPS and setting up a VPN server yourself instead of third party solutions? Wouldn't a dedicated IP be better?
 A: Using a dedicated VPS as a VPN or SSH tunnel is not a very good idea.  
 1. Limited number of servers (limited to one, to be precise).  
@@ -38,11 +64,3 @@ On the other hand, pretty much anyone who can afford buying a few servers, or ev
 ### Q: How do browser VPNs compare to client VPNs? What will happen if I use both? Are there any benefits to doing that?
 A: There is no such thing as a browser VPN, VPNs work on the transport layer, while browsers work on the application layer. Anything that is advertised as a "browser VPN" is in fact just a proxy. If you use a chain of a VPN and a proxy, the traffic to the proxy will go through your VPN and everything after that will also go through the proxy, services are going to recognize your external IP as that of the proxy.  
 It is not going to break anything, but it will be slower than using just one or the other, especially if the locations of the VPN and the proxy are far apart. As for privacy and security, it is overkill for anything that is not criminally illegal and is unlikely to save you from the feds for anything that is.
-
-### Q: I am using OpenVPN on Windows and my tunnel is slow, what can I do to optimize the speed?
-For VPN over UDP, add the following lines to your .ovpn config file:  
-`sndbuf 393216`  
-`rcvbuf 393216`  
-`push "sndbuf 393216"`  
-`push "rcvbuf 393216"`  
-For a more detailed solution to speeding up your VPN, read [this guide](http://winaero.com/blog/speed-up-openvpn-and-get-faster-speed-over-its-channel/).
