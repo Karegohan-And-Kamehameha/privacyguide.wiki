@@ -5,6 +5,7 @@
 * [That One Privacy Site](https://thatoneprivacysite.net/) − a comparison of VPN and e-mail providers.
 * [Privacy Tools](https://privacytoolsio.github.io/privacytools.io/) − a list of recommended services and programs.
 * [The Tin Hat](https://thetinhat.com/index.html) − a blog dedicated to privacy.
+* [/r/privacy FAQ](https://www.reddit.com/r/privacy/wiki/index) − contains answers to many questions regarding privacy.
 ## Anonymity checkers
 * [ipleak.net](https://ipleak.net/) − basic anonymity tests.
 * [DNS leak test](https://www.dnsleaktest.com/)
