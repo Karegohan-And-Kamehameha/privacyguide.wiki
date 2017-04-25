@@ -26,8 +26,9 @@ Safebrowsing uses Google services to verify that links don't lead to malware and
 ### Geolocation
 Geolocation is used for location aware browsing, which is an obvious threat to privacy. To disable geolocation, set `browser.search.geoip.url` to blank, `geo.wifi.uri` to blank, and `geo.enabled` to `false`.
 
-### Tabs Crash Reporting
-Reports when tabs crash. To disable crash reporting set `browser.tabs.crashReporting.sendReport` to `false`.
+### Crash Reporting
+Reports when tabs crash. To disable crash reporting set `browser.tabs.crashReporting.sendReport` to `false`.  
+And the same for plugins. Set `dom.ipc.plugins.reportCrashURL` to `false`.
 
 ### Device sensors
 Read [this article](https://blog.lukaszolejnik.com/stealing-sensitive-browser-data-with-the-w3c-ambient-light-sensor-api/) if you want to learn how device sensors can be used to violate your privacy. To disable device sensors set `device.sensors.enabled` to `false`.
@@ -38,5 +39,35 @@ The battery status of your device can be used to fingerprint you. To disable the
 ### Website monitoring of clipboard and context menu
 By default, websites know when you copy parts of the page into the clipboard or open a context menu. To prevent this behavior set `dom.event.clipboardevents.enabled` and `dom.event.contextmenu.enabled` to `false`.
 
+### EME
+I am not sure why this setting is even present in Waterfox, considering that Adobe EME has been gutted from it, but better safe than sorry. Set `media.eme.enabled` to `false`.
+
+### Punycode domain names
+Read [this article](https://www.wordfence.com/blog/2017/04/chrome-firefox-unicode-phishing/) to learn how punycode can be used for extremely convincing phishing techniques. Set `network.IDN_show_punycode` to `true`.
+
+### Third party cookies
+Third party cookies are used almost exclusively for tracking, so it's best to disable them. Set `network.cookie.cookieBehavior` to `1`.
+
+### IPv6 DNS
+DNS requests via IPv6 can lead to IP leaks. Disable them by setting `network.dns.disableIPv6` to `true`.
+
+### Prefetching
+Prefetching is used to send requests to websites that are likely to be visited in the future. Disabling prefetching may slow the browsing experience a bit, but will save traffic and protect privacy. Set `network.dns.disablePrefetch` to `true`, `network.http.speculative-parallel-limit` to `0`, and `network.prefetch-next` to `false`.
+
+### DNS via proxy
+Force proxies to use their own DNS servers to resolve requests. Set `network.proxy.socks_remote_dns` to `true`.
+
+### Plugins
+Set all plugins to be disabled by default. Only enable the plugins that you use. Set `plugin.default.state` to `0`.
+
+### Do not track
+Tell sites that you do not want to be tracked. Set `privacy.donottrackheader.enabled` to `true`.
+
+### Social
+Disable all the social junk in the browser. Set `social.remote-install.enabled` and `social.toast-notifications.enabled` to `false`, `social.directories` and `social.whitelist` to blank.
+
 ### WebGL
 According to some sources, WebGL can be used to fingerprint your browser by generating a report hash. This technique can be tested [here](https://browserleaks.com/webgl). To disable WebGL set `webgl.disabled` to `true`.
+
+### Fonts
+Check out [this test](https://browserleaks.com/fonts) to see how your fonts can be fingerprinted. Simply limiting the amount of detectable fonts doesn't solve the problem, because the way even one font is rendered can still be used for fingerprinting and can cause websites to look uglier or even certain languages not to work properly, therefore settings that limit the amount of fonts are not included.
