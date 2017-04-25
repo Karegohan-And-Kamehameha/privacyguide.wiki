@@ -1,0 +1,2 @@
+## Overview
+An Operating System is the core of computer's software environment, in the event of it being compromised, privacy on the internet becomes a goal that can not be achieved. Therefore, the choice of an OS is the task of the utmost importance. However, just like with every other problem that involves privacy, compromises must be made in order to achieve usability. While [Temple OS](http://www.templeos.org/) may very well be the most private and secure operating system in the world, few would seriously consider using it for more than a few hours.
