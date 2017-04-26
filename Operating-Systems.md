@@ -31,3 +31,5 @@ Pros of Windows Embedded in comparison to Windows 7:
 * Updates can be integrated into the distribution using an utility called Windows Embedded Developer Update (WEDU).
 * Comes with a powerful toolkit that can help configure the distribution, select required components, tweak their settings and execute arbitrary commands upon completion of the installation.
 * Has a longer period of support (10/13/2020 extended support end date for WE7S compared to 1/14/2020 for Windows 7).
+
+Additionally see [this guide](https://www.ghacks.net/2017/02/11/blocking-telemetry-in-windows-7-and-8-1/) to learn how to disable tracking in Windows 7. Since the spyware updates are not served to Windows Embedded 7 Standard, only the sections on blocked hosts and scheduled tasks are applicable to it.
