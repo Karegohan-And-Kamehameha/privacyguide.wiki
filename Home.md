@@ -1,6 +1,10 @@
-# Privacy Guide
+## Introduction
 
-This is a guide to help people stay anonymous on the internet. New sections are going to be added to the guide over time.
+This is a guide to help people stay anonymous on the internet. New sections are going to be added to the guide over time. This guide covers some advanced topics and technical details involving operating systems, web browsers, virtual private networks and other areas that involve privacy. Its target audience are people who already have a firm understanding of the basics of privacy and the terminology involved; it is not a privacy guide for beginners and was never intended as such. There are many great beginners privacy guides out there, for example [The Crypto Paper](https://cryptoseb.pw/paper.html) by Seb. If you are a beginner wanting to get involved with privacy, security and crypto, read that. For more in-depth theoretical knowledge on the subject take a look at the [Lectures section](https://github.com/Karegohan-And-Kamehameha/privacyguide/wiki/Useful-links#lectures) of the useful links in this guide, those are some really good lectures that can help you understand the theory behind the technologies involved.
+
+## Threat model
+
+The threat model used for this guide assumes a medium to high threat level. The methods described in the guide are enough to prevent companies from tracking you, to stop your ISP from snooping on your traffic, and to make it fairly hard (but not impossible) for government agencies to link you to your online activities. Basically, it is going to be enough of a headache for them to not bother with you for DMCA violations and other misdemeanors, but not enough to hide something highly illegal − that would require a completely different level of security, such as using Tails.
 
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v2
