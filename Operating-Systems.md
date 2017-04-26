@@ -24,7 +24,7 @@ However, Windows 7 is not the best Windows solution for privacy mindful users. T
 Pros of Windows Embedded in comparison to Windows 7:  
 * Can be downloaded and legally used for free.
 * Doesn't require activation.
-* Easily customizable, you can install only the component that you actually need and none of the bloat.
+* Easily customizable, you can install only the components that you need and none of the bloat.
 * Better for privacy because certain components that can act as spyware don't even have to be installed.
 * Runs faster due to not having to load all the extra junk.
 * Requires less disk space.
