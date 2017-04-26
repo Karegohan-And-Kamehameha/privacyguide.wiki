@@ -9,5 +9,5 @@ The threat model used for this guide assumes a medium to high threat level. The 
 ## Contributions
 
 If you find this guide lacking in any aspect, please suggest your contributions via the issue tracker of this repository. For a contribution to be accepted it has to include justification of the suggested changes along with solid evidence in favor of your case. For example, if you are suggesting an additional setting change for Waterfox, it has to include the specifics of how the default setting threatens privacy and proof that changing the setting to the suggested value is not going to break any important functionality of the browser.  
-For all other feedback and in case of questions do not hesitate to e-mail me or contact me on [Reddit](https://www.reddit.com/user/Karegohan_and_Kameha/).
+For all other feedback and in case of questions do not hesitate to e-mail me or contact me on [Reddit](https://www.reddit.com/user/Karegohan_and_Kameha/).  
 [PGP Key](https://github.com/Karegohan-And-Kamehameha/privacyguide/blob/master/pgp_key)
