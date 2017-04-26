@@ -11,3 +11,9 @@ Examples of algorithms that can still be considered secure:
 **AES** − even in its weakest form, AES-128 is cryptographically secure and is going to remain secure in the foreseeable future.  
 **3DES** − not to be confused with simple DES, this implementation of the algorithm uses 3 iterations of regular DES for encryption. It has a cryptographic strength of 112 bits against the meet-in-the-middle attack, it is used in low power devices, such as smart cards and can be considered relatively secure.  
 **All public key algorithms with a cryptographic strength of 100 bits or above** − these algorithms are secure and are going to remain secure against attacks by traditional computers, however all of these common methods of asymmetric encryption are likely to soon become obsolete with the rise of quantum computers, due to them being able to perform certain mathematical tasks, many of which are related to these algorithms, in polynomial time.
+
+### Q: What is the difference between key length and cryptographic strength?
+A: Key length is, as the name states, simply the length of the key. Cryptographic strength is the amount of bits of entropy that an algorithm has against the best known attack. For example, 3DES has the key length of 56*3=168, due to it being three iterations of a 56 bit DES key, but the cryptographic strength of 3DES is only about 112, because of the meet-in-the-middle attack, which allows the adversary to attack one of the iterations separately from the other two.  
+As another example, this image demonstrates the cryptographic strength of public key algorithms:
+![](https://i.imgur.com/P0sGLIr.png)
+As you can see, the two variables have little in common and are not always the same or even linearly correlated.
