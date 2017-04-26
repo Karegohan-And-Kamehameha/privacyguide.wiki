@@ -6,6 +6,13 @@
 * [Privacy Tools](https://privacytoolsio.github.io/privacytools.io/) − a list of recommended services and programs.
 * [The Tin Hat](https://thetinhat.com/index.html) − a blog dedicated to privacy.
 * [/r/privacy FAQ](https://www.reddit.com/r/privacy/wiki/index) − contains answers to many questions regarding privacy.
+
+## Decentralized networks
+* [Tor](https://www.torproject.org/)
+* [I2P](https://geti2p.net/en/)
+* [Freenet](https://freenetproject.org/)
+* [ZeroNet](https://zeronet.readthedocs.io/en/latest/)
+
 ## Anonymity checkers
 * [ipleak.net](https://ipleak.net/) − basic anonymity tests.
 * [DNS leak test](https://www.dnsleaktest.com/)
