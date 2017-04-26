@@ -6,6 +6,8 @@ In the end the choice boils down to Linux vs. Windows, but because an OS is not 
 ## Linux
 Choosing the right Linux distro can be a difficult task, considering the huge selection of available options. However, as far as privacy goes, almost all of them are going to be satisfactory. To be precise, all of them except Ubuntu. [Here](https://www.fsf.org/blogs/rms/ubuntu-spyware-what-to-do) are the details of privacy concerns about Ubuntu.
 
+For the purpose of maximum security the recommended solution is [Qubes](https://www.qubes-os.org/) − it is a distro based on the Linux kernel integrated with Xen that isolates the software running on it via a series of virtual machines, making it much harder for malware to compromise the entire system.
+
 As far as privacy distros go, [Tails](https://tails.boum.org/) is the traditionally recommended one, being a sub project of TOR, it routes all of the internet traffic through the anonymous network, however that also imposes all of the limitations that are usually associated with TOR.
 
 Nevertheless, as has been mentioned earlier, you can not really go wrong with most Linux distros: Debian, Fedora, Arch, Gentoo, Mint, openSUSE − they are all going to get the job done, the rest is just a matter of preference. My personal favorite is Manjaro, it combines the bleeding edge of a rolling release distro and the power of pacman and AUR with a user friendly interface and some neat features, such as kernel and driver management GUIs.
