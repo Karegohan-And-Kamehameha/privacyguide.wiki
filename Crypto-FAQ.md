@@ -17,3 +17,6 @@ A: Key length is, as the name states, simply the length of the key. Cryptographi
 As another example, this image demonstrates the cryptographic strength of public key algorithms:
 ![](https://i.imgur.com/P0sGLIr.png)
 As you can see, the two variables have little in common and are not always the same or even linearly correlated.
+
+### Q: What is the difference between symmetric and asymmetric cryptography?
+A: All cryptographic cypher require two keys: a key that is used for encryption and a key that is used for decryption. In case of symmetric algorithms those two keys are identical, meaning that to decrypt a message the recipient has to have the same key that was used for encryption. On the other hand, if an algorithm is asymmetric, the key used for decryption is different from the key used for encryption. All public key cryptosystems are asymmetric, because they use a pair of a public key and a private key, which allows anyone to encrypt a message using the public key, but only the intended recipient is able to decrypt it using the corresponding private key.
