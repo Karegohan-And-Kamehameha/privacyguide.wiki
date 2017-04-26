@@ -6,6 +6,11 @@ This is a guide to help people stay anonymous on the internet. New sections are 
 
 The threat model used for this guide assumes a medium to high threat level. The methods described in the guide are enough to prevent companies from tracking you, to stop your ISP from snooping on your traffic, and to make it fairly hard (but not impossible) for government agencies to link you to your online activities. Basically, it is going to be enough of a headache for them to not bother with you for DMCA violations and other misdemeanors, but not enough to hide something highly illegal − that would require a completely different level of security, such as using Tails.
 
+## Contributions
+
+If you find this guide lacking in any aspect, please suggest your contributions via the issue tracker of this repository. For a contribution to be accepted it has to include justification of the suggested changes along with solid evidence in favor of your case. For example, if you are suggesting an additional setting change for Waterfox, it has to include the specifics of how the default setting threatens privacy and proof that changing the setting to the suggested value is not going to break any important functionality of the browser.  
+For all other feedback and in case of questions do not hesitate to e-mail me or contact me on [Reddit](https://www.reddit.com/user/Karegohan_and_Kameha/).
+
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v2
 
