@@ -19,7 +19,7 @@
 
 * [Firefox /g/uide](http://www.logicalincrements.com/firefox/) − a somewhat outdated guide on Firefox customization.
 * [Ghacks user.gs](https://github.com/ghacksuserjs/ghacks-user.js) − a config file with an overkill amount of Firefox settings.  
-* [Pale moon incompatible addons](https://addons.palemoon.org/incompatible/) − a list of alternatives to popular addons that are not compatible with Pale Moon.
+* [Pale Moon incompatible addons](https://addons.palemoon.org/incompatible/) − a list of alternatives to popular addons that are not compatible with Pale Moon.
 
 ## Decentralized networks
 * [Tor](https://www.torproject.org/)
