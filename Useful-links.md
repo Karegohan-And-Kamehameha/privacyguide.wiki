@@ -2,6 +2,8 @@
 * [EFF Surveillance Self-Defense guides](https://ssd.eff.org/)
 * [The Tin Hat](https://thetinhat.com/index.html) − a blog dedicated to privacy.
 * [/r/privacy FAQ](https://www.reddit.com/r/privacy/wiki/index) − contains answers to many questions regarding privacy.
+* [The Crypto Paper](https://cryptoseb.pw/paper.html) − a guide on privacy and crypto.
+* [CryptoParty Guides](https://www.cryptoparty.in/learn/how-tos) − guides on privacy and security.
 
 ## Software recommendations
 
