@@ -4,6 +4,8 @@
 * [/r/privacy FAQ](https://www.reddit.com/r/privacy/wiki/index) − contains answers to many questions regarding privacy.
 * [The Crypto Paper](https://cryptoseb.pw/paper.html) − a guide on privacy and crypto.
 * [CryptoParty Guides](https://www.cryptoparty.in/learn/how-tos) − guides on privacy and security.
+* [BestVPN Privacy guide](https://www.bestvpn.com/the-ultimate-privacy-guide/) − a solid guide on privacy and encryption, despite the website being an obvious affiliate of popular VPN providers.
+* [IVPN Privacy guides](https://www.ivpn.net/privacy-guides) − guides by a VPN provider, include some advanced topics.
 
 ## Software recommendations
 
