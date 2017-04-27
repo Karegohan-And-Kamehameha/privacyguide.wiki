@@ -1,11 +1,24 @@
-## Guides and recommendations
+## Privacy guides
 * [EFF Surveillance Self-Defense guides](https://ssd.eff.org/)
-* [Prism Break](https://prism-break.org/en/)
-* [Firefox /g/uide](http://www.logicalincrements.com/firefox/) − a somewhat outdated guide on Firefox customization.
-* [That One Privacy Site](https://thatoneprivacysite.net/) − a comparison of VPN and e-mail providers.
-* [Privacy Tools](https://privacytoolsio.github.io/privacytools.io/) − a list of recommended services and programs.
 * [The Tin Hat](https://thetinhat.com/index.html) − a blog dedicated to privacy.
 * [/r/privacy FAQ](https://www.reddit.com/r/privacy/wiki/index) − contains answers to many questions regarding privacy.
+
+## Software recommendations
+
+* [Privacy Tools](https://privacytoolsio.github.io/privacytools.io/) − a list of recommended services and programs.
+* [Prism Break](https://prism-break.org/en/) − FOSS alternatives to popular proprietary software.
+* [Alternativeto.net](https://alternativeto.net/) − a user made list of alternatives to popular software.
+
+## Virtual Private Networks
+
+* [That One Privacy Site](https://thatoneprivacysite.net/) − a comparison of VPN and e-mail providers.
+* [/r/VPN](https://www.reddit.com/r/VPN/) − a subreddit dedicated to VPNs.
+* [/r/VPNReviews](https://www.reddit.com/r/vpnreviews) − a subreddit for user reviews of popular VPN providers.
+
+## Browser addons and settings
+
+* [Firefox /g/uide](http://www.logicalincrements.com/firefox/) − a somewhat outdated guide on Firefox customization.
+* [Ghacks user.gs](https://github.com/ghacksuserjs/ghacks-user.js) − a config file with an overkill amount of Firefox settings.
 
 ## Decentralized networks
 * [Tor](https://www.torproject.org/)
