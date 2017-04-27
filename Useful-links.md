@@ -50,6 +50,7 @@
 * [Online proxy checker](http://www.checker.freeproxy.ru/checker/) − fast and easy way to check large proxy lists.
 * [Free Proxy List](http://www.freeproxylists.net/) − a large list of public proxies.
 * [Hidemy.name](https://hidemy.name/) − another list of public proxies.
+* [Have I peeb pwned?](https://haveibeenpwned.com/) − a service that notifies you if a service that has an account associated with your e-mail has been compromised.
 
 ## Search engines
 * [Searx.me](https://searx.me/) − a hackable FOSS meta search engine.
