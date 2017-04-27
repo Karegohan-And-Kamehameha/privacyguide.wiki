@@ -39,6 +39,7 @@
 * [Browser fingerprinting test](https://panopticlick.eff.org/)
 * [Cache tracking checker](http://lucb1e.com/rp/cookielesscookies/)
 * [Browserleaks.com](https://browserleaks.com/) − a whole range of tests using various fingerprinting techniques.
+* [ghacks test list](https://www.ghacks.net/2015/12/28/the-ultimate-online-privacy-test-resource-list/) − the ultimate online privacy test resource list.
 
 ## Online services
 * [Virustotal](https://www.virustotal.com/en/) − scan suspicious files for malware with many popular scanners.  
