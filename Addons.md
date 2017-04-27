@@ -99,6 +99,8 @@ Extensions in these category may be helpful, but have limited use cases and are 
 
 [BetterPrivacy](https://addons.mozilla.org/en-US/firefox/addon/betterprivacy/) − deletes Flash LSOs on a periodic basis. Even if you have Flash enabled, it is highly recommended that you disable LSOs globally via the flash player settings, 99.9% of flash applications are going to work just fine with LSOs disabled, making this extension unnecessary.
 
+[Privacy Settings](https://addons.mozilla.org/en-US/firefox/addon/privacy-settings/) − an addon that can quickly toggle some of the privacy settings mentioned in the corresponding section. Does not bring anything new to the table if you are already tweaking settings by hand, but can be useful for beginners.
+
 ## Userscripts  
 ### [Anti-adblock killer Reek](https://github.com/reek/anti-adblock-killer)
 This userscript helps combat websites that employ techniques that prevent them from functioning when an ad blocking extension is detected. Meant to be used together with the corresponding ad blocking list.
