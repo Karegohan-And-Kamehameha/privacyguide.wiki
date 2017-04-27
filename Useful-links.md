@@ -52,6 +52,8 @@
 * [DuckDuckGo](https://duckduckgo.com/) − trust me, I'm a duck.
 * [Pipl.com](https://pipl.com/) − a search engine that helps you find user accounts of people.
 * [Shodan](https://www.shodan.io/) − a search engine for hackers that can help find devices connected to the internet.
+* [Sharedir](https://sharedir.com/) − a search engine for files uploaded to file hosting sites.
+* [Torrentz²](https://torrentz2.eu/) − a meta search engine for torrents.
 
 ## Lectures
 * [Stanford Networking Class](https://www.youtube.com/playlist?list=PLx_Dnlrnkd6f3mtJgmoBk2ugbRsf3ZxkH) − basics of how networks work.
