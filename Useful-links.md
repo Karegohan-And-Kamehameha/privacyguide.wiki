@@ -34,6 +34,25 @@
 * [Browser fingerprinting test](https://panopticlick.eff.org/)
 * [Cache tracking checker](http://lucb1e.com/rp/cookielesscookies/)
 * [Browserleaks.com](https://browserleaks.com/) − a whole range of tests using various fingerprinting techniques.
+
+## Online services
+* [Virustotal](https://www.virustotal.com/en/) − scan suspicious files for malware with many popular scanners.  
+* [Stolen Camera Finder](http://www.stolencamerafinder.com/) − find your stolen camera or phone by the metadata of photos taken with it.  
+* [TextNow](https://www.textnow.com/messaging) − free US virtual phone numbers that can be used for registration with various services.  
+* [APK Pure](https://apkpure.com/) − download android apps without Google Play.
+* [Namecheap Whois](https://www.namecheap.com/domains/whois.aspx) − Whois lookup.
+* [Online proxy checker](http://www.checker.freeproxy.ru/checker/) − fast and easy way to check large proxy lists.
+* [Free Proxy List](http://www.freeproxylists.net/) − a large list of public proxies.
+* [Hidemy.name](https://hidemy.name/) − another list of public proxies.
+
+## Search engines
+* [Searx.me](https://searx.me/) − a hackable FOSS meta search engine.
+* [Searx mirror list](http://stats.searx.oe5tpo.com/) − health report of public Searx mirrors.
+* [Startpage](https://www.startpage.com/) − a search engine powered by Google search that doesn't track you.
+* [DuckDuckGo](https://duckduckgo.com/) − trust me, I'm a duck.
+* [Pipl.com](https://pipl.com/) − a search engine that helps you find user accounts of people.
+* [Shodan](https://www.shodan.io/) − a search engine for hackers that can help find devices connected to the internet.
+
 ## Lectures
 * [Stanford Networking Class](https://www.youtube.com/playlist?list=PLx_Dnlrnkd6f3mtJgmoBk2ugbRsf3ZxkH) − basics of how networks work.
 * [MIT Computer Systems Security](https://www.youtube.com/playlist?list=PLUl4u3cNGP62K2DjQLRxDNRi0z2IRWnNh) − a detailed course on network security and types of exploits and vulnerabilities.
