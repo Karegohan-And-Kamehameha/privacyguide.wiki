@@ -6,6 +6,7 @@
 * [CryptoParty Guides](https://www.cryptoparty.in/learn/how-tos) − guides on privacy and security.
 * [BestVPN Privacy guide](https://www.bestvpn.com/the-ultimate-privacy-guide/) − a solid guide on privacy and encryption, despite the website being an obvious affiliate of popular VPN providers.
 * [IVPN Privacy guides](https://www.ivpn.net/privacy-guides) − guides by a VPN provider, include some advanced topics.
+* [E-mail self-defense guide](https://emailselfdefense.fsf.org/en/) − a guide to encrypted e-mail by the FSF.
 
 ## Software recommendations
 
