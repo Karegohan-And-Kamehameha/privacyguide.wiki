@@ -97,6 +97,8 @@ Extensions in these category may be helpful, but have limited use cases and are 
 
 [Priv8](https://addons.mozilla.org/en-US/firefox/addon/priv8/) − provides sandboxes for tabs opened via the extension interface. May be useful when using multiple accounts of a service, but does not improve privacy when content policy is properly configured globally (using uMatrix, for example). Especially considering that recent versions of Waterfox already support similar functionality using [Tab Containers](https://testpilot.firefox.com/experiments/containers).
 
+[Test Pilot Containers](https://testpilot.firefox.com/experiments/containers) − the Containers feature of Mozilla's test pilot experiments can increase the privacy of browsing by allowing tabs to run in containers with separate cookies and even enforce certain websites to always run in the container, which can be a great policy for using websites such as Facebook and Twitter, which track you across the web. It is going to be a great feature in the future, but currently the Test Pilot sends too much data to Mozilla to be recommended for privacy purposes.
+
 [BetterPrivacy](https://addons.mozilla.org/en-US/firefox/addon/betterprivacy/) − deletes Flash LSOs on a periodic basis. Even if you have Flash enabled, it is highly recommended that you disable LSOs globally via the flash player settings, 99.9% of flash applications are going to work just fine with LSOs disabled, making this extension unnecessary.
 
 [Privacy Settings](https://addons.mozilla.org/en-US/firefox/addon/privacy-settings/) − an addon that can quickly toggle some of the privacy settings mentioned in the corresponding section. Does not bring anything new to the table if you are already tweaking settings by hand, but can be useful for beginners.
