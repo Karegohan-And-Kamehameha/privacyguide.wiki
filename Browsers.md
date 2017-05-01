@@ -57,4 +57,4 @@ All of these browsers seem to lack publicly available audits by independent revi
 
 ## Other browsers
 
-These include, but are not limited to, Midori, Konqueror, Qupzilla and other open source browsers. They are typically small projects maintained by a dedicated group of developers and can often be buggy or lack certain features that are common in more popular browsers. While their privacy features may be solid, they simply lack the extensive security testing, feature set and extensibility of Gecko-based browsers.
+These include Midori, Konqueror, Qupzilla, and other open source browsers. They are typically small projects maintained by a dedicated group of developers and can often be buggy or lack certain features that are common in more popular browsers. While their privacy features may be solid, they simply lack the extensive security testing, feature set and extensibility of Gecko-based browsers.
