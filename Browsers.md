@@ -45,6 +45,10 @@ Chrome's open source counterpart. It doesn't include all of the tracking methods
 
 These browsers have all the privacy issues that Chromium has and possibly more, which can't be verified due to the closed source code.
 
+## Safari
+
+All the things said about Opera and Vivaldi also apply to it, the only difference is in ditching one untrustworthy corporation for another.
+
 # Browsers that may be acceptable in terms of privacy, but are not recommended for use
 
 ## SRWare Iron, Inox, Ungoogled-Chromium, Iridium, Brave, Other privacy oriented Chromium based browsers
