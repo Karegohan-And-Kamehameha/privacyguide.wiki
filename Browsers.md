@@ -47,7 +47,7 @@ These browsers have all the privacy issues that Chromium has and possibly more, 
 
 ## Safari
 
-All the things said about Opera and Vivaldi also apply to it, the only difference is in ditching one untrustworthy corporation for another.
+All the things said about Opera and Vivaldi also apply to it, the only difference is in ditching one untrustworthy corporation for another. According to the [license agreement](https://www.apple.com/legal/sla/docs/Safari.pdf) Safari collects "Diagnostics and Usage data" which includes a unique system identifier. You can opt out of data collection, but since the source code of the browser is closed there is no way to verify that the collection process stops if opted out.
 
 ## Maxthon
 
