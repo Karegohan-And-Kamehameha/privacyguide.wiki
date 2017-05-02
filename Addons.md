@@ -13,6 +13,8 @@ Disconnect, Privacy Badger, Waterfox built-in tracking protection − these are 
 A granulated script blocker and content control manager from the authors of uBlock Origin. Probably the most important addon for security and privacy. Also works in Pale Moon.  
 Recommended settings: everything except css and images globally blocked by default, if websites don't load properly, unlock first party content and, if needed, other content sources one by one. Be sure to also enable blocking of hyperlink auditing and local storage deletion in the settings and activate the hosts files for blocking trackers and malware.
 
+In this repository you will find a [list of global uMatrix rules](https://github.com/Karegohan-And-Kamehameha/privacyguide/blob/master/umatrix-rules.txt) which blocks known trackers, ad networks and social media globally and allows known CDNs, APIs, and video playback websites, but blocks their cookies. Their tracking capabilities can be neutralized by using Decentraleyes. Google is also allowed globally because blocking it would break ReCaptcha on many websites. If you wish to use any of the blocked websites, you can disable strict blocking by creating local rules.
+
 Alternatives:  
 NoScript − a much less powerful script blocker with some additional capabilities of protection against XSS, cross-zone DNS attacks and clickjacking. It is a common misconception that these techniques are unique to NoScript, but in reality the authors just use buzzwords to conceal functionality that is already present in uMatrix.  
 RequestPolicy Continued − a content source manager without diversification by types of content. It was useful before uMatrix got ported to Firefox, but has lost its uses since.  
