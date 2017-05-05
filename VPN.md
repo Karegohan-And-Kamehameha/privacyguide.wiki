@@ -76,6 +76,14 @@ To do it on your DD-WRT router, follow [this guide](https://www.ivpn.net/knowled
 To do it on Windows open the registry editor and add a key in the following format:  
 `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\services\Tcpip\Parameters\PersistentRoutes\\[ip address of host you want to bypass],255.255.255.255,[IP address of your gateway],1`
 
+Tunneling certain applications around the VPN is also possible. On Windows it can be done using a program called [ForceBindIP](https://r1ch.net/projects/forcebindip), the usage instructions and download links for which can be found on the project's website.
+
+### Q: Should I use a VPN for gaming?
+
+The answer to this question can be less straightforward than it seems. It really depends on how the VPN is configured and where the game servers are located. The reason for this is because unlike in the case of the majority of other internet traffic, connection speed does not matter much for gaming, what matters is latency. In some cases a VPN can actually improve latency, if the VPN servers are fast and are located close to the game servers, while you are located far away. On the other hand, if the game servers are located next door and the VPN server is halfway around the world, the lag will be horrific. So, as a general rule if you decide to use a VPN for gaming, choose the VPN server closest to the game servers, and preferably the lowest possible level of encryption.
+
+However, VPNs are not the only thing to consider when trying to improve latency for gaming. Another important factor is network settings. Two programs to optimize network settings on Windows are [Leatrix Latency Fix](http://www.leatrix.com/leatrix-latency-fix) and [TCP Optimizer](http://www.speedguide.net/downloads.php). They do different things, so it is recommended to use both.
+
 ### Q: How come VPNs can charge so little compared to ISPs for the same amount of bandwidth per month?
 A: ISPs need a shitload of infrastructure to function, including routers in buildings, hubs in telecommunication centers, etc. Additionally they are subject to a HUGE amount of governmental scrutiny, there are entire sections in codexes and standards that are written solely for regulation of telecommunication companies.  
 On the other hand, pretty much anyone who can afford buying a few servers, or even renting a few VPSs can be a VPN provider.
