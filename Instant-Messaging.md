@@ -9,7 +9,7 @@ For many of us instant messaging has become not just an important part of our li
 
 **[P2P](https://en.wikipedia.org/wiki/Peer-to-peer)** or Peer-to-peer − a form of communication in which the clients are connected directly, without using a server.
 
-Below are some of the protocols and clients used for instant messaging. For privacy purposes both the protocol and the client have to be FOSS to consider a connection relatively private, but in the case of centralized networks the entity that hosts the server also has to be trusted.
+Below are some of the protocols and clients used for instant messaging. For privacy purposes both the protocol and the client have to be FOSS to consider a connection relatively private, but in the case of centralized networks the entity that hosts the server also has to be trusted. End-to-end encryption can provide a basis for this trust, but it is only the case if the client and server software are FOSS, making it is possible to confirm that the protocol has not been compromised.
 
 ## Proprietary Social Networks
 **Facebook, Twitter, LinkedIn, Google+, MySpace, Vkontakte, Odnoklassniki, QZone, Tuenti**
