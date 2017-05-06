@@ -1,0 +1,10 @@
+## Introduction
+For many of us instant messaging has become not just an important part of our lives, but also the main means of communication with other people. However, the majority of popular instant messengers are either inherently insecure or have been backdoored and compromised on purpose. Nevertheless, I was hesitant about even writing this section of the guide, because more often than not we do not have a choice of what we use for IM communication and have to stick with whatever is used by our tech illiterate friends or the companies we work at. More often than not, those solutions fall short in terms of privacy, therefore when using them it is important to remember that all of the information revealed using these solutions can be accessed by government agencies, creator company employees, and possibly other adversaries. The aforementioned solutions can still be used, but it is advised not to reveal any sensitive or compromising information using them. There is a lot of confusion surrounding the subject, therefore the first thing that needs to be done is understanding the terminology.
+
+**[Protocol](https://en.wikipedia.org/wiki/Communications_protocol)** − a system consisting of the network, algorithms, ciphers, and other rules used for communication.
+
+**[Client](https://en.wikipedia.org/wiki/Instant_messaging#Clients)** − a piece of software used for communications using a protocol. Most protocols come with official clients, which often causes confusion between the two, there do however exist third party clients that support multiple protocols. In terms of privacy the protocol is usually more important than the client, but the latter should not be neglected either.
+
+**[Server](https://en.wikipedia.org/wiki/Server_(computing))** − the back-end of the protocol, where the messages are being sent for transmission to the client of the other party. It regulates the network.
+
+**[P2P](https://en.wikipedia.org/wiki/Peer-to-peer)** or Peer-to-peer − a form of communication in which the clients are connected directly, without using a server.
