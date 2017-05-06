@@ -8,3 +8,31 @@ For many of us instant messaging has become not just an important part of our li
 **[Server](https://en.wikipedia.org/wiki/Server_(computing))** − the back-end of the protocol, where the messages are being sent for transmission to the client of the other party. It regulates the network.
 
 **[P2P](https://en.wikipedia.org/wiki/Peer-to-peer)** or Peer-to-peer − a form of communication in which the clients are connected directly, without using a server.
+
+Below are some of the protocols and clients used for instant messaging. For privacy purposes both the protocol and the client have to be FOSS to consider a connection relatively private, but in the case of centralized networks the entity that hosts the server also has to be trusted.
+
+## Proprietary Social Networks
+**Facebook, Twitter, LinkedIn, Google+, MySpace, Vkontakte, Odnoklassniki, QZone, Tuenti**
+
+## FOSS Distributed Social Networks
+**Diaspora, GNU Social, Hubzilla, Movim, and [many others](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)**
+
+## Proprietary Centralized Messaging Protocols
+**Skype, OSCAR, QQ, Gadu-Gadu, MSNP, Steam, Yahoo Messenger (YMSG)**
+
+## FOSS Centralized Messaging Protocols
+**XMPP, Signal, IRC, Matrix, Mumble, Zephyr**
+
+## Other Centralized Messaging Protocols
+**Telegram, Wickr**  
+These protocols have implemented end-to-end encryption and received security audits, but are not completely FOSS. They are considered to be relatively secure, but due to the closed-source server side implementation it can not be verified.
+
+## FOSS P2P Messaging Protocols
+**Bitmessage, Tox, Ricochet, GNU Ring, Retroshare**
+
+## Proprietary IM Clients
+(excluding those with own protocol)  
+**WhatsApp, ICQ, AIM, Viber, Trillian**
+
+## FOSS Multiprotocol Clients
+**Miranda NG, Pidgin, Adium, Telepathy, Kopete**
