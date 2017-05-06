@@ -15,7 +15,7 @@ Below are some of the protocols and clients used for instant messaging. For priv
 **Facebook, Twitter, LinkedIn, Google+, MySpace, Vkontakte, Odnoklassniki, QZone, Tuenti**
 
 ## FOSS Distributed Social Networks
-**Diaspora, GNU Social, Hubzilla, Movim, and [many others](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)**
+**Diaspora, GNU Social, Hubzilla, Movim, Minds, and [many others](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)**
 
 ## Proprietary Messaging Protocols
 **Skype, OSCAR, QQ, Gadu-Gadu, MSNP, Steam, YMSG, Discord, BBM, Hike, Hookt, GroupWise, KakaoTalk, WeChat**
