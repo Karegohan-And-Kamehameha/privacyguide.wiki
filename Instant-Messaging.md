@@ -17,14 +17,14 @@ Below are some of the protocols and clients used for instant messaging. For priv
 ## FOSS Distributed Social Networks
 **Diaspora, GNU Social, Hubzilla, Movim, and [many others](https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking)**
 
-## Proprietary Centralized Messaging Protocols
-**Skype, OSCAR, QQ, Gadu-Gadu, MSNP, Steam, Yahoo Messenger (YMSG)**
+## Proprietary Messaging Protocols
+**Skype, OSCAR, QQ, Gadu-Gadu, MSNP, Steam, YMSG, Discord, BBM, Hike, Hookt, GroupWise, KakaoTalk, WeChat**
 
 ## FOSS Centralized Messaging Protocols
-**XMPP, Signal, IRC, Matrix, Mumble, Zephyr**
+**XMPP, Signal, IRC, Matrix, Mumble, Zephyr, SIP/SIMPLE, Surespot**
 
 ## Other Centralized Messaging Protocols
-**Telegram, Wickr**  
+**Telegram, Wickr, Threema**  
 These protocols have implemented end-to-end encryption and received security audits, but are not completely FOSS. They are considered to be relatively secure, but due to the closed-source server side implementation it can not be verified.
 
 ## FOSS P2P Messaging Protocols
@@ -32,7 +32,12 @@ These protocols have implemented end-to-end encryption and received security aud
 
 ## Proprietary IM Clients
 (excluding those with own protocol)  
-**WhatsApp, ICQ, AIM, Viber, Trillian**
+**WhatsApp, ICQ, AIM, Viber, Trillian, eBuddy XMS, IBM Sametime, iChat, Kik, Libon, Line, Apple Messages, Paltalk, QIP, Sicher, Upptalk**
 
 ## FOSS Multiprotocol Clients
-**Miranda NG, Pidgin, Adium, Telepathy, Kopete**
+**Miranda NG, Pidgin, Adium, Telepathy, Kopete, BitlBee, Empathy, Jitsi, Kadu**
+
+## Further Reading
+[EFF Secure Messaging Scorecard](https://www.eff.org/secure-messaging-scorecard)  
+[Comparison of IM Protocols](https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_protocols)  
+[Comparison of IM Clients](https://en.wikipedia.org/wiki/Comparison_of_instant_messaging_clients)  
