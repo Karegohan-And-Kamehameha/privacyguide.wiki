@@ -18,9 +18,11 @@ Recommended settings: everything except css and images globally blocked by defau
 In this repository you will find a [list of global uMatrix rules](https://github.com/Karegohan-And-Kamehameha/privacyguide/blob/master/umatrix-rules.txt) which blocks known trackers, ad networks and social media globally and allows known CDNs, APIs, and video playback websites, but blocks their cookies. Their tracking capabilities can be neutralized by using Decentraleyes. Google is also allowed globally because blocking it would break ReCaptcha on many websites. If you wish to use any of the blocked websites, you can disable strict blocking by creating local rules.
 
 Alternatives:  
-NoScript − a much less powerful script blocker with some additional capabilities of protection against XSS, cross-zone DNS attacks and clickjacking. It is a common misconception that these techniques are unique to NoScript, but in reality the authors just use buzzwords to conceal functionality that is already present in uMatrix.  
 RequestPolicy Continued − a content source manager without diversification by types of content. It was useful before uMatrix got ported to Firefox, but has lost its uses since.  
 Policeman − a powerful content control manager that has most of the functionality of uMatrix, but without the matrix interface.
+
+### [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/)  
+While much less powerful at granular content control than uMatrix, it has some additional capabilities of protection against XSS, cross-zone DNS attacks and clickjacking, as well as a website boundaries control module that acts like a sandbox for websites. Can be used in conjunction with uMatrix to take advantage of these additional security features. In case of such use, it is recommended to allow scripts globally in NoScript and use uMatrix for script control.
 
 ### [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/)  
 An addon by the EFF that redirects http websites to their https versions where supported. It also contains an SSL observatory that verifies the integrity of https certificates within the browser.  
