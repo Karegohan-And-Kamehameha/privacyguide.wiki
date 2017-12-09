@@ -41,7 +41,7 @@ By default, websites know when you copy parts of the page into the clipboard or 
 
 ### Additional APIs  
 These APIs do not pose known privacy or security threats, but it can be a good idea to disable them anyway if you do not use them, simply to decrease the amount of possible attack vectors. To disable them, set the following values to `false`:  
-`dom.gamepad.enabled`, `dom.gamepad.extensions.enabled` − gamepad API.
+`dom.gamepad.enabled`, `dom.gamepad.extensions.enabled` − gamepad API.  
 `dom.use_watchdog` − [passwords age analyzer](https://blog.mozilla.org/labs/2012/03/watchdog-visualize-how-old-your-passwords-are/), can be disabled, since you shouldn't be using the built-in password manager in the first place.  
 `dom.vibrator.enabled` − Vibrator API.  
 `dom.vr.enabled` − VR API.
