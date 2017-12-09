@@ -7,9 +7,9 @@ When it comes to browsers, the rules stay the same: the more functionality a bro
 The task here is to find a browser that supports all relevant technologies, while maintaining the power and flexibility of customization of blocking features that may be detrimental to privacy. Additionally, the browser has to be free and open source in order to verify its integrity and should not be produced or directly affiliated with a company that gets a major portion of its revenue from tracking users, such as targeted advertisement, to avoid a conflict of interest. Below is a list of browsers and some reasons why they should be used or avoided.
 
 # Browsers currently acceptable in terms of privacy
-## Firefox
+## Firefox ESR 52
 
-When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en-US/firefox/products/) used to be the go to browser, however with the deprecation of XUL/XPCOM extensions, things are about to change. Firefox 57 is going to mark the end of the rich feature set of the browser, and some of the features are going to be gutted [even earlier](https://blog.mozilla.org/addons/2017/02/16/the-road-to-firefox-57-compatibility-milestones/). One could always stay on the ESR channel until April 2018, when ESR 52 is going to be deprecated, but that would only mean delaying the inevitable. Therefore it only logically follows, that Firefox must be abandoned in favor of forks that are going to stay true to the original ideology of Mozilla as opposed to what it has become today.
+When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en-US/firefox/products/) used to be the go to browser, however with the deprecation of XUL/XPCOM extensions, things have changed. Firefox 57 has marked the end of the rich feature set of the browser, marking Firefox customization effectively dead. The ESR channel is on life support until April 2018, when ESR 52 is going to be deprecated. It can not be relied on as a long term solution. Therefore it only logically follows, that Firefox must be abandoned in favor of forks that are going to stay true to the original ideology of Mozilla as opposed to what it has become today.
 
 ## Waterfox
 
@@ -28,6 +28,10 @@ When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en
 [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) is probably the best out-of-the-box solution in terms of privacy. It is a modified version of Firefox ESR, that comes with a built-in Tor network and hardened privacy settings. While Tor Browser may be the best solution for hardcore anonymity uses, such as avoiding government agencies for highly illegal activities, it is not a practical option for general purpose browsing due to the speed limitations of the Tor network.
 
 # Browsers that are not acceptable in terms of privacy
+
+##Firefox Quantum
+
+Firefox Quantum, aka Firefox 57+, has marked the beginning of a new era for the browser. While implementing Servo elements into the engine has allowed the browser to become faster at rendering pages, the political decision to get rid of XUL/XPCOM extensions, as well as the plethora of gutted features, has left it wanting in terms of customization and feature set. Another recent concern is the partnership between Mozilla in Cliqz, which involves shipping the Cliqz experiment to a portion of the German users of Firefox. Cliqz is posed as a privacy respecting browser and search engine, but according to their own [transparency](https://cliqz.com/en/whycliqz/transparency) sheet, the amount of data they collect can put Chrome to shame. Their recent purchase of Ghostery, which has exhibited similar behavior in the past, further proves this point.
 
 ## Internet Explorer/Edge
 
