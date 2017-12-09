@@ -17,7 +17,11 @@ When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en
 
 ## Pale Moon
 
-[Pale Moon](https://www.palemoon.org/) is the second feature rich browser recommended for privacy. It is based on a fork of the Gecko engine called Goanna, which maintains the old pre-australis front-end of the browser together with a more modern, patched back-end. It has enhanced security and privacy features, such as a built in canvas spoofer and lacks certain risky features, such as WebRTC. It doesn't support all of the latest Firefox addons, but the vast majority of the useful ones either work or have working alternatives. While it lacks certain features, such as some HTML5 technologies, e10s, WebExtensions, and a modern media parser, it remains a fast a secure browser with a solid foundation. Moonchild has also recently [announced](https://forum.palemoon.org/viewtopic.php?f=1&t=15505&sid=b5dffa404d7014e47f99e035738cb15c) his plans to create a fork of the recent Mozilla Platform, this would translate into a separate project which would be feature-wise similar to Waterfox, but with a more clear long term perspective.
+[Pale Moon](https://www.palemoon.org/) is the second feature rich browser recommended for privacy. It is based on a fork of the Gecko engine called Goanna, which maintains the old pre-australis front-end of the browser together with a more modern, patched back-end. It has enhanced security and privacy features, such as a built in canvas spoofer and lacks certain risky features, such as WebRTC. It doesn't support all of the latest Firefox addons, but the vast majority of the useful ones either work or have working alternatives. While it lacks certain features, such as some HTML5 technologies, e10s, WebExtensions, and a modern media parser, it remains a fast a secure browser with a solid foundation.
+
+## Basilisk
+
+[Basilisk](https://www.basilisk-browser.org/) is Moonchild's new UXP-based browser, which supports many features of new versions of Firefox, including partial support of WebExtensions. It is very new and still contains a lot of bugs and Mozilla atavisms. It is also considered testing software, which puts its security under question. The current builds are also not well optimized and are noticeably slower than Waterfox and Pale Moon.
 
 ## SeaMonkey
 
@@ -29,7 +33,7 @@ When it comes to privacy and customization, [Firefox](https://www.mozilla.org/en
 
 # Browsers that are not acceptable in terms of privacy
 
-##Firefox Quantum
+## Firefox Quantum
 
 Firefox Quantum, aka Firefox 57+, has marked the beginning of a new era for the browser. While implementing Servo elements into the engine has allowed the browser to become faster at rendering pages, the political decision to get rid of XUL/XPCOM extensions, as well as the plethora of gutted features, has left it wanting in terms of customization and feature set. Another recent concern is the partnership between Mozilla in Cliqz, which involves shipping the Cliqz experiment to a portion of the German users of Firefox. Cliqz is posed as a privacy respecting browser and search engine, but according to their own [transparency](https://cliqz.com/en/whycliqz/transparency) sheet, the amount of data they collect can put Chrome to shame. Their recent purchase of Ghostery, which has exhibited similar behavior in the past, further proves this point.
 
